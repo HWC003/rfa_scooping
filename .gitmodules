@@ -1,0 +1,3 @@
+[submodule "mink"]
+	path = mink
+	url = git@github.com:kevinzakka/mink.git
